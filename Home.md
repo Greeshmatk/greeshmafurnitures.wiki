@@ -1,2 +1,2 @@
 Welcome to the greeshmafurnitures wiki!
-intro
+[intro](https://github.com/Greeshmatk/greeshmafurnitures/wiki/intro)
