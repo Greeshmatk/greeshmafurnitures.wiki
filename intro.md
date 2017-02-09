@@ -1,1 +1,1 @@
-introduction[register](https://github.com/Greeshmatk/greeshmafurnitures/wiki/register)
+![inroduction page](https://github.com/Greeshmatk/greeshmafurnitures/blob/master/images/introduction.GIF?raw=true)introduction[register](https://github.com/Greeshmatk/greeshmafurnitures/wiki/register)
